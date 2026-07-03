@@ -15,6 +15,25 @@ Exploratory data analysis of a Netflix-style content catalog using pandas, matpl
 5. Content rating distribution
 6. Movie duration distribution
 
+## Project Screenshots
+### Content Type Distribution
+![Content Type](screenshots/01_content_type.png)
+
+### Top Genres
+![Top Genres](screenshots/02_top_genres.png)
+
+### Content Growth
+![Content Growth](screenshots/03_content_growth.png)
+
+### Top Countries
+![Top Countries](screenshots/04_top_countries.png)
+
+### Rating Distribution
+![Rating Distribution](screenshots/05_rating_distribution.png)
+
+### Movie Duration Distribution
+![Movie Duration](screenshots/06_movie_duration.png)
+
 ## How to Run
 ```bash
 pip install pandas matplotlib seaborn
